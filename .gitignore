@@ -39,3 +39,5 @@ docs/config/*.properties
 *.jar
 !gradle/wrapper/gradle-wrapper.jar
 *.jar.bak-*
+
+/AGENTS.md
