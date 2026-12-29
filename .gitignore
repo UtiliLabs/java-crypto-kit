@@ -15,7 +15,6 @@ bin/
 dist/
 
 # IDE 확장(예: Java 업그레이드 도구)이 남기는 작업 기록. 도구 호출 내역이 들어갈 수 있으므로 커밋하지 않는다.
-.github/modernize/
 
 # 실제 키·비밀값·로컬 설정은 저장소에 넣지 않는다(예제 파일만 허용)
 *.key
@@ -40,4 +39,3 @@ docs/config/*.properties
 !gradle/wrapper/gradle-wrapper.jar
 *.jar.bak-*
 
-/AGENTS.md
